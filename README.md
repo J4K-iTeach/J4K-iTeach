@@ -1,0 +1,165 @@
+<div align="center">
+
+<img src="./assets/banner.svg" width="100%" alt="J4K iTeach, Inc. — Building software that works for everyone" />
+
+<a href="https://github.com/J4K-iTeach">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=820&height=42&lines=Welcome+to+J4K+iTeach%2C+Inc.;Android+Applications+and+Developer+Tools;Bots%2C+Automation+and+Web+Solutions;Open+Source+Software+and+Digital+Solutions" alt="Typing animation" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=J4K-iTeach&label=Profile%20views&color=16a34a&style=for-the-badge" alt="Profile views" />
+<a href="https://github.com/J4K-iTeach?tab=followers"><img src="https://img.shields.io/github/followers/J4K-iTeach?label=Followers&style=for-the-badge&color=16a34a&logo=github&logoColor=white" alt="Followers" /></a>
+<img src="https://img.shields.io/badge/Official%20Account-J4K%20iTeach%2C%20Inc.-0b5c3f?style=for-the-badge&logo=github&logoColor=white" alt="Official Account" />
+<img src="https://img.shields.io/badge/Open%20Source-%F0%9F%92%9A-16a34a?style=for-the-badge" alt="Open Source" />
+
+</div>
+
+---
+
+## About J4K iTeach, Inc.
+
+**J4K iTeach, Inc.** develops software applications, developer tools and digital solutions for Android, the web and messaging platforms.
+
+Our work focuses on products that are fast, reliable and easy to use. We design every application with attention to performance, stability and a clean user experience, so that professional tools remain accessible to everyone.
+
+### What We Do
+
+| Android Applications | Bots and Automation |
+|---|---|
+| Lightweight Android applications and system tools, designed for speed, stability and offline use on real devices. | Telegram and Discord bots, support systems and automation tools built for dependable round-the-clock operation. |
+
+| Web Solutions | Developer Tools |
+|---|---|
+| Websites, web applications and APIs with clean design and responsive layouts for phones, tablets and computers. | Terminals, code editors, browsers and utilities that help developers build faster and work with confidence. |
+
+### Our Standards
+
+1. **Quality** — Every release is tested for stability before it reaches users.
+2. **Performance** — Applications stay fast and lightweight, even on entry-level devices.
+3. **Accessibility** — Professional software should remain free and easy to use wherever possible.
+4. **Open Source** — Our public code is transparent, so the community can learn from it and build on it.
+5. **Support** — Users can reach us through our official support channels for help and feedback.
+
+---
+
+## 🧑‍💻 Languages
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,kotlin,scala,zig,py,js,ts,php,ruby,go,rust,swift,dart&perline=8" alt="Languages row 1" />
+
+<img src="https://skillicons.dev/icons?i=lua,perl,r,julia,haskell,elixir,clojure,html,css,sass,graphql,regex,solidity,latex,bash,powershell&perline=8" alt="Languages row 2" />
+
+</div>
+
+## 🎨 Frontend
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,vuejs,angular,svelte,nextjs,nuxtjs,astro,remix,gatsby,bootstrap,tailwindcss,materialui,jquery,vite,webpack,threejs&perline=8" alt="Frontend" />
+
+</div>
+
+## ⚙️ Backend & APIs
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,deno,bun,expressjs,nestjs,django,flask,fastapi,laravel,rails,spring,dotnet,apollo,prisma,sequelize,workers&perline=8" alt="Backend" />
+
+</div>
+
+## 📱 Mobile & Desktop
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=android,flutter,react,electron,tauri,unity,unrealengine,qt,gtk,arduino,raspberrypi,apple,windows,linux,ubuntu,debian&perline=8" alt="Mobile and desktop" />
+
+</div>
+
+## 🗄️ Databases
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,redis,firebase,supabase,dynamodb,elasticsearch,kafka,appwrite&perline=8" alt="Databases" />
+
+</div>
+
+## ☁️ DevOps, Tools & Platforms
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab,docker,kubernetes,nginx,vercel,netlify,heroku,cloudflare,aws,gcp,azure,terraform,ansible&perline=8" alt="DevOps and platforms" />
+
+<img src="https://skillicons.dev/icons?i=vscode,idea,androidstudio,pycharm,phpstorm,clion,visualstudio,sublime,atom,vim,neovim,emacs,figma,illustrator,aftereffects,blender&perline=8" alt="Editors and design tools" />
+
+<img src="https://skillicons.dev/icons?i=gradle,maven,cmake,npm,yarn,pnpm,postman,selenium,cypress,vitest,opencv,tensorflow,pytorch,anaconda,wordpress,discordbots&perline=8" alt="Build, test and AI tools" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+<img src="https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bots" />
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=J4K-iTeach&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9&ring_color=22c55e&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=J4K-iTeach&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9&langs_count=8" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=J4K-iTeach&theme=tokyonight&hide_border=true&background=0d1117&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=J4K-iTeach&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true&area_color=16a34a&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=J4K-iTeach&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt="GitHub trophies" />
+
+</div>
+
+---
+
+## What We Build
+
+```text
+📱 Android Apps      →  fast, lightweight, offline-first
+🤖 Bots              →  Telegram & Discord, running 24/7
+🌐 Websites & APIs   →  tools people actually use
+🛠️ Developer Tools   →  terminals, editors, browsers, hosting
+🔓 Open Source       →  free code for everyone
+```
+
+---
+
+## Connect
+
+<div align="center">
+
+<a href="https://github.com/J4K-iTeach"><img src="https://img.shields.io/badge/GitHub-J4K--iTeach-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://t.me/J4KiTeachSupportBot"><img src="https://img.shields.io/badge/Telegram%20Support-%40J4KiTeachSupportBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Support" /></a>
+
+<br/><br/>
+
+⭐ **Star our repositories to support J4K iTeach, Inc. and future open-source development.** ⭐
+
+**Powered by J4K iTeach, Inc.** 💚
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4ade80,45:16a34a,75:0b5c3f,100:052e22&height=130&section=footer&animation=fadeIn" width="100%" alt="Footer" />
