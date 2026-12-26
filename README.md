@@ -116,8 +116,8 @@ Our work focuses on products that are fast, reliable and easy to use. We design 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=J4K-iTeach&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9&ring_color=22c55e&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=J4K-iTeach&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9&langs_count=8" alt="Top languages" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=J4K-iTeach&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9&ring_color=22c55e&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=J4K-iTeach&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9&langs_count=8" alt="Top languages" />
 
 <br/>
 
@@ -125,11 +125,14 @@ Our work focuses on products that are fast, reliable and easy to use. We design 
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=J4K-iTeach&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true&area_color=16a34a&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=J4K-iTeach&theme=tokyonight" alt="Profile details and contribution activity" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=J4K-iTeach&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt="GitHub trophies" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=J4K-iTeach&theme=tokyonight" alt="GitHub summary stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=J4K-iTeach&theme=tokyonight" alt="Repositories per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=J4K-iTeach&theme=tokyonight" alt="Most commit language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=J4K-iTeach&theme=tokyonight&utcOffset=8" alt="Productive time" />
 
 </div>
 
