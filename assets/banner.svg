@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="J4K iTeach, Inc."><defs></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="J4K iTeach"><defs></defs>
 <rect width="1200" height="340" fill="#052e22"/>
 <text x="24" y="300" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="300" font-weight="900" fill="#ffffff" opacity="0.08">J4K</text>
 <text x="56" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="118" font-weight="900" fill="#ffffff">J4K</text>
 <text x="56" y="258" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="118" font-weight="900" fill="#4ade80">iTeach</text>
 <rect x="560" y="54" width="4" height="232" fill="#facc15"><animate attributeName="opacity" values="0.45;1;0.45" dur="3.5s" repeatCount="indefinite"/></rect>
 <text x="606" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="5" fill="#bbf7d0">OFFICIAL GITHUB ACCOUNT</text>
-<text x="606" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff">Incorporated</text>
+<text x="606" y="164" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff">Independent Developer</text>
 <text x="606" y="218" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#d1fae5">Software applications, developer tools</text>
 <text x="606" y="252" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#d1fae5">and digital solutions for everyone</text>
 <rect x="20" y="20" width="1160" height="300" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>

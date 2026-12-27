@@ -1,25 +1,25 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="J4K iTeach, Inc. — Building software that works for everyone" />
+<img src="./assets/banner.svg" width="100%" alt="J4K iTeach — Building software that works for everyone" />
 
 <a href="https://github.com/J4K-iTeach">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=820&height=42&lines=Welcome+to+J4K+iTeach%2C+Inc.;Android+Applications+and+Developer+Tools;Bots%2C+Automation+and+Web+Solutions;Open+Source+Software+and+Digital+Solutions" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=820&height=42&lines=Welcome+to+J4K+iTeach;Android+Applications+and+Developer+Tools;Bots%2C+Automation+and+Web+Solutions;Open+Source+Software+and+Digital+Solutions" alt="Typing animation" />
 </a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=J4K-iTeach&label=Profile%20views&color=16a34a&style=for-the-badge" alt="Profile views" />
 <a href="https://github.com/J4K-iTeach?tab=followers"><img src="https://img.shields.io/github/followers/J4K-iTeach?label=Followers&style=for-the-badge&color=16a34a&logo=github&logoColor=white" alt="Followers" /></a>
-<img src="https://img.shields.io/badge/Official%20Account-J4K%20iTeach%2C%20Inc.-0b5c3f?style=for-the-badge&logo=github&logoColor=white" alt="Official Account" />
+<img src="https://img.shields.io/badge/Official%20Account-J4K%20iTeach-0b5c3f?style=for-the-badge&logo=github&logoColor=white" alt="Official Account" />
 <img src="https://img.shields.io/badge/Open%20Source-%F0%9F%92%9A-16a34a?style=for-the-badge" alt="Open Source" />
 
 </div>
 
 ---
 
-## About J4K iTeach, Inc.
+## About J4K iTeach
 
-**J4K iTeach, Inc.** develops software applications, developer tools and digital solutions for Android, the web and messaging platforms.
+**J4K iTeach** develops software applications, developer tools and digital solutions for Android, the web and messaging platforms.
 
 Our work focuses on products that are fast, reliable and easy to use. We design every application with attention to performance, stability and a clean user experience, so that professional tools remain accessible to everyone.
 
@@ -159,9 +159,9 @@ Our work focuses on products that are fast, reliable and easy to use. We design 
 
 <br/><br/>
 
-⭐ **Star our repositories to support J4K iTeach, Inc. and future open-source development.** ⭐
+⭐ **Star our repositories to support J4K iTeach and future open-source development.** ⭐
 
-**Powered by J4K iTeach, Inc.** 💚
+**Powered by J4K iTeach** 💚
 
 </div>
 
