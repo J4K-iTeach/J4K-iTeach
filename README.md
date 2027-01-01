@@ -43,19 +43,6 @@ We build products that are fast, reliable, and easy to use — with careful atte
 
 ---
 
-## ⭐ Featured Projects
-
-| Project | What It Does | Focus |
-|---|---|---|
-| **[ClipDrop](https://github.com/J4K-iTeach/ClipDrop)** | A free, all-in-one social media downloader — paste a public link, preview it, and save videos, images, or MP3 with no sign-up. | Web · JavaScript |
-| **[Pakra](https://github.com/J4K-iTeach/Pakra)** | An advanced Android file manager and archiver with APK & Mod Studio, binary analysis, and editors. | Android · Java |
-| **[Terxo](https://github.com/J4K-iTeach/Terxo)** | A fast, modern Android terminal with its own package repository — install developer tools and manage projects from your phone. | Android · Shell |
-| **[LeafHost](https://github.com/J4K-iTeach/LeafHost)** | Host Telegram and Discord bots directly on your Android phone — no cloud server, no login, and no monthly fee. | Bots · Android |
-| **[JustEdit](https://github.com/J4K-iTeach/JustEdit)** | A fast, accurate, full-featured code editor for Android — syntax highlighting, tabs, and a built-in file station, fully offline. | Android · Java |
-| **[Pazec](https://github.com/J4K-iTeach/Pazec)** | An Android browser with built-in network and API capture — no certificate needed, works with any VPN. | Android · Java |
-
----
-
 ## 🧑‍💻 Languages
 
 <div align="center">
