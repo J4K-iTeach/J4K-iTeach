@@ -2,9 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="J4K iTeach — Building software that works for everyone" />
 
-<a href="https://github.com/J4K-iTeach">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=820&height=42&lines=Welcome+to+J4K+iTeach;Android+Applications+%26+Developer+Tools;Bots%2C+Automation+%26+Web+Solutions;Open-Source+Software+for+Everyone" alt="J4K iTeach — Android applications, developer tools, bots, automation, and web solutions" />
-</a>
+<img src="./assets/caption.svg" width="720" alt="Welcome to J4K iTeach. Android applications and developer tools. Bots, automation and web solutions. Open source software and digital solutions." />
 
 <br/>
 

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="64" viewBox="0 0 720 64" role="img" aria-label="Welcome to J4K iTeach. Android applications and developer tools. Bots, automation and web solutions. Open source software and digital solutions.">
+  <title>Welcome to J4K iTeach</title>
+  <defs>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .line{
+      font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      font-size:25px;
+      font-weight:600;
+      fill:#22c55e;
+      opacity:0;
+      animation:cycle 12s ease-in-out infinite;
+    }
+    .l1{animation-delay:0s}
+    .l2{animation-delay:3s}
+    .l3{animation-delay:6s}
+    .l4{animation-delay:9s}
+    @keyframes cycle{
+      0%{opacity:0; transform:translateY(10px)}
+      4%{opacity:1; transform:translateY(0)}
+      21%{opacity:1; transform:translateY(0)}
+      25%{opacity:0; transform:translateY(-10px)}
+      100%{opacity:0; transform:translateY(-10px)}
+    }
+    .bar{
+      transform-origin:360px 54px;
+      animation:sweep 3s ease-in-out infinite;
+    }
+    @keyframes sweep{
+      0%{transform:scaleX(0); opacity:0}
+      18%{transform:scaleX(1); opacity:1}
+      82%{transform:scaleX(1); opacity:1}
+      100%{transform:scaleX(0); opacity:0}
+    }
+    @media (prefers-reduced-motion: reduce){
+      .line,.bar{animation:none}
+      .l1{opacity:1}
+      .bar{opacity:1}
+    }
+  </style>
+  <text class="line l1" x="360" y="36" text-anchor="middle">Welcome to J4K iTeach</text>
+  <text class="line l2" x="360" y="36" text-anchor="middle" textLength="620" lengthAdjust="spacingAndGlyphs">Android Applications and Developer Tools</text>
+  <text class="line l3" x="360" y="36" text-anchor="middle">Bots, Automation and Web Solutions</text>
+  <text class="line l4" x="360" y="36" text-anchor="middle" textLength="620" lengthAdjust="spacingAndGlyphs">Open Source Software and Digital Solutions</text>
+  <rect class="bar" x="260" y="52" width="200" height="4" rx="2" fill="url(#sweep)"/>
+</svg>
