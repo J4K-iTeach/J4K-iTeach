@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="J4K iTeach — Building software that works for everyone" />
+<img src="./assets/banner.svg?v=3" width="100%" alt="J4K iTeach — Building software that works for everyone" />
 
-<img src="./assets/caption.svg" width="720" alt="Welcome to J4K iTeach. Android applications and developer tools. Bots, automation and web solutions. Open source software and digital solutions." />
+<img src="./assets/caption.svg?v=3" width="720" alt="Welcome to J4K iTeach. Android applications and developer tools. Bots, automation and web solutions. Open source software and digital solutions." />
 
-<br/>
+<p align="center">
+  <sub>Open-source software and digital solutions, built fast, reliable and accessible for everyone.</sub>
+</p>
 
 <img src="https://komarev.com/ghpvc/?username=J4K-iTeach&label=Profile%20views&color=16a34a&style=for-the-badge" alt="Profile views" />
 <a href="https://github.com/J4K-iTeach?tab=followers"><img src="https://img.shields.io/github/followers/J4K-iTeach?label=Followers&style=for-the-badge&color=16a34a&logo=github&logoColor=white" alt="Followers" /></a>
