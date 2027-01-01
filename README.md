@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" width="100%" alt="J4K iTeach — Building software that works for everyone" />
 
 <a href="https://github.com/J4K-iTeach">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=820&height=42&lines=Welcome+to+J4K+iTeach;Android+Applications+and+Developer+Tools;Bots%2C+Automation+and+Web+Solutions;Open+Source+Software+and+Digital+Solutions" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=820&height=42&lines=Welcome+to+J4K+iTeach;Android+Applications+%26+Developer+Tools;Bots%2C+Automation+%26+Web+Solutions;Open-Source+Software+for+Everyone" alt="J4K iTeach — Android applications, developer tools, bots, automation, and web solutions" />
 </a>
 
 <br/>
@@ -19,27 +19,40 @@
 
 ## About J4K iTeach
 
-**J4K iTeach** develops software applications, developer tools and digital solutions for Android, the web and messaging platforms.
+**J4K iTeach** is an independent software studio building applications, developer tools, and digital solutions for Android, the web, and messaging platforms.
 
-Our work focuses on products that are fast, reliable and easy to use. We design every application with attention to performance, stability and a clean user experience, so that professional tools remain accessible to everyone.
+We build products that are fast, reliable, and easy to use — with careful attention to performance, stability, and clean design, so professional-grade tools stay accessible to everyone.
 
 ### What We Do
 
 | Android Applications | Bots and Automation |
 |---|---|
-| Lightweight Android applications and system tools, designed for speed, stability and offline use on real devices. | Telegram and Discord bots, support systems and automation tools built for dependable round-the-clock operation. |
+| Lightweight applications and system tools designed for speed, stability, and dependable offline use on real devices. | Telegram and Discord bots, support systems, and automation tools built for dependable, round-the-clock operation. |
 
 | Web Solutions | Developer Tools |
 |---|---|
-| Websites, web applications and APIs with clean design and responsive layouts for phones, tablets and computers. | Terminals, code editors, browsers and utilities that help developers build faster and work with confidence. |
+| Websites, web applications, and APIs with clean design and responsive layouts for phones, tablets, and desktops. | Terminals, code editors, browsers, and utilities that help developers build faster and work with confidence. |
 
 ### Our Standards
 
-1. **Quality** — Every release is tested for stability before it reaches users.
-2. **Performance** — Applications stay fast and lightweight, even on entry-level devices.
-3. **Accessibility** — Professional software should remain free and easy to use wherever possible.
-4. **Open Source** — Our public code is transparent, so the community can learn from it and build on it.
-5. **Support** — Users can reach us through our official support channels for help and feedback.
+1. **Quality** — Every release is tested for stability before it reaches our users.
+2. **Performance** — Our applications stay fast and lightweight, even on entry-level devices.
+3. **Accessibility** — Professional software should be free and easy to use wherever possible.
+4. **Open Source** — We develop in the open, so the community can learn from our code and build on it.
+5. **Support** — Reach us anytime through our official support channels for help and feedback.
+
+---
+
+## ⭐ Featured Projects
+
+| Project | What It Does | Focus |
+|---|---|---|
+| **[ClipDrop](https://github.com/J4K-iTeach/ClipDrop)** | A free, all-in-one social media downloader — paste a public link, preview it, and save videos, images, or MP3 with no sign-up. | Web · JavaScript |
+| **[Pakra](https://github.com/J4K-iTeach/Pakra)** | An advanced Android file manager and archiver with APK & Mod Studio, binary analysis, and editors. | Android · Java |
+| **[Terxo](https://github.com/J4K-iTeach/Terxo)** | A fast, modern Android terminal with its own package repository — install developer tools and manage projects from your phone. | Android · Shell |
+| **[LeafHost](https://github.com/J4K-iTeach/LeafHost)** | Host Telegram and Discord bots directly on your Android phone — no cloud server, no login, and no monthly fee. | Bots · Android |
+| **[JustEdit](https://github.com/J4K-iTeach/JustEdit)** | A fast, accurate, full-featured code editor for Android — syntax highlighting, tabs, and a built-in file station, fully offline. | Android · Java |
+| **[Pazec](https://github.com/J4K-iTeach/Pazec)** | An Android browser with built-in network and API capture — no certificate needed, works with any VPN. | Android · Java |
 
 ---
 
@@ -141,11 +154,11 @@ Our work focuses on products that are fast, reliable and easy to use. We design 
 ## What We Build
 
 ```text
-📱 Android Apps      →  fast, lightweight, offline-first
-🤖 Bots              →  Telegram & Discord, running 24/7
-🌐 Websites & APIs   →  tools people actually use
-🛠️ Developer Tools   →  terminals, editors, browsers, hosting
-🔓 Open Source       →  free code for everyone
+📱 Android Apps      →  Fast, lightweight, and offline-first
+🤖 Bots & Automation →  Telegram and Discord, running 24/7
+🌐 Websites & APIs   →  Practical tools people actually use
+🛠️ Developer Tools   →  Terminals, editors, browsers, and hosting
+🔓 Open Source       →  Free, transparent code for everyone
 ```
 
 ---
@@ -159,9 +172,9 @@ Our work focuses on products that are fast, reliable and easy to use. We design 
 
 <br/><br/>
 
-⭐ **Star our repositories to support J4K iTeach and future open-source development.** ⭐
+⭐ **If our work helps you, consider starring a repository — it supports J4K iTeach and future open-source development.** ⭐
 
-**Powered by J4K iTeach** 💚
+**Built with care by J4K iTeach** 💚
 
 </div>
 
